@@ -28,7 +28,7 @@ Instead of relying on a heavy agent framework, this application implements a lig
 ## Local Setup
 
 ```bash
-git clone [https://github.com/vivek-codes123/YOUR-REPO-NAME.git](https://github.com/vivek-codes123/YOUR-REPO-NAME.git)
+git clone (https://github.com/vivek-codes123/YOUR-REPO-NAME.git)
 cd YOUR-REPO-NAME
 pip install -r requirements.txt
 ```
